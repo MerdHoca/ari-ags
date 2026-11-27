@@ -155,12 +155,12 @@ window.YONTEM_HTML = `
 <p class="yt-k">Cepeda vd. (2006), Psychological Bulletin · Ebbinghaus (1885)</p>
 
 <h3>2. Hatırlama pratiği (test etkisi)</h3>
-<p><b>Ne yapıyoruz:</b> Her videonun yanında o videoya özel soru hedefi var; tekrarlar "not oku" değil "10 soru çöz" şeklinde.</p>
+<p><b>Ne yapıyoruz:</b> Her videonun yanında o videoya özel soru hedefi var; tekrarlar "not oku" değil "15 soru çöz" şeklinde; soru hedefleri sürüm 2 ile yaklaşık iki katına çıktı.</p>
 <p><b>Neden:</b> Bilgiyi tekrar okumak yerine hatırlamaya çalışmak, uzun süreli öğrenmeyi daha güçlü kalıcı kılar.</p>
 <p class="yt-k">Roediger &amp; Karpicke (2006), Psychological Science</p>
 
-<h3>3. Karma çalışma (sözel + sayısal aynı gün)</h3>
-<p><b>Ne yapıyoruz:</b> Her gün bir sayısal ve en az bir sözel hat var. Matematik tek başına bir güne yığılmıyor.</p>
+<h3>3. Karma çalışma (sözel + sayısal aynı gün, sözel dersler dönüşümlü)</h3>
+<p><b>Ne yapıyoruz:</b> Her gün matematik ve bir sözel ders var. Sözel ders her gün değişir (Türkçe, Eğitim Bilimleri, Tarih, Coğrafya, Mevzuat); kalan işi çok olan ve uzun süredir çalışılmayan ders öne geçer, dün çalışılan ders bugün gelmez. Mantık konusu olan günde yeni matematik konusu gelmez, matematik o gün soru çalışmasına döner.</p>
 <p><b>Neden:</b> Farklı türde konuları dönüşümlü çalışmak hem sıkılmayı azaltır hem de konular arası ayrım becerisini geliştirir.</p>
 <p class="yt-k">Rohrer &amp; Taylor (2007), Instructional Science</p>
 
@@ -174,8 +174,8 @@ window.YONTEM_HTML = `
 <p><b>Neden:</b> "Ne zaman ve ne yapacağım" belirsizliği azaldıkça başlama ihtimali artar; plan gerçek hayata uyduğunda bırakılmaz.</p>
 <p class="yt-k">Gollwitzer (1999), American Psychologist — uygulama niyetleri</p>
 
-<h3>6. Kısa dersler önce (hedef gradyanı ve küçük kazanımlar)</h3>
-<p><b>Ne yapıyoruz:</b> Türkçe (11 sa) ilk sırada; ilk haftalarda hızlı biten konular ve rozetler var.</p>
+<h3>6. Bitmeye yakın dersi bitir (hedef gradyanı ve küçük kazanımlar)</h3>
+<p><b>Ne yapıyoruz:</b> Bitmesine az kalan ders döngüde öne alınır; ilk haftalarda hızlı biten konular ve rozetler var. Bütün konu videoları 15 Mart'a kadar bitecek şekilde planlanır; Takip sekmesi hedefe göre kaç gün önde ya da geride olduğunu gösterir.</p>
 <p><b>Neden:</b> İnsanlar hedefe yaklaştıkça çabasını artırır; görünür küçük ilerlemeler motivasyonun en güçlü kaynaklarındandır.</p>
 <p class="yt-k">Kivetz vd. (2006), Journal of Marketing Research · Amabile &amp; Kramer (2011), The Progress Principle</p>
 
@@ -203,5 +203,6 @@ window.YONTEM_HTML = `
 <p class="yt-k">Dweck (2006), Mindset · Hattie &amp; Timperley (2007), Review of Educational Research</p>
 
 <h3>11. Dönemler</h3>
-<p>1. dönem (15 Ocak'a kadar): günde ~2 saat, temel kurma. 2. dönem: günde ~5 saat, haftalık deneme. Final (21 Nisan – 7 Mayıs): tekrar ve deneme ağırlıklı. Sınav: 8 Mayıs 2027.</p>
+<p>1. dönem (15 Ocak'a kadar): günde ~2 saat, Pazartesi ~4 saat; iki haftada bir Pazartesi mini deneme. 2. dönem: günde ~5 saat, Pazartesi ~6 saat ve tam deneme. 15 Mart: bütün konu videoları biter; sonrası soru, tekrar ve deneme. Final (21 Nisan – 7 Mayıs): tekrar ve deneme ağırlıklı. Sınav: 8 Mayıs 2027.</p>
 `;
+

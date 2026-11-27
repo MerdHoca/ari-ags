@@ -129,11 +129,11 @@ window.BOLUMLER = [
 {"id":"Hqa-KjEc6Tg","ad":"Bütüncül Eğitim Anlayışı ve Öğrenme Çıktıları Çerçevesi","yt":"Hqa-KjEc6Tg","bas":0,"sn":1960},
 {"id":"g-dXpXRExBs","ad":"Kavramsal Beceriler - I","yt":"g-dXpXRExBs","bas":0,"sn":2248},
 {"id":"mIaOuTvq5Nw","ad":"Kavramsal Beceriler - II","yt":"mIaOuTvq5Nw","bas":0,"sn":2317},
-{"id":"eT3iBYrdX-A","ad":"Vııı","yt":"eT3iBYrdX-A","bas":0,"sn":2308}]},
+{"id":"eT3iBYrdX-A","ad":"Kavramsal Beceriler - III","yt":"eT3iBYrdX-A","bas":0,"sn":2308}]},
 {"id":"tymm-pab","ad":"İçerik ve Programlar Arası Bileşenler","zor":2,"tur":"konu","v":[
 {"id":"2vFPRBD22I4","ad":"İçerik Çerçevesi","yt":"2vFPRBD22I4","bas":0,"sn":1193},
 {"id":"kzWh6s_rmIM","ad":"Programlar Arası Bileşenler-Sosyal Duygusal Öğrenme Becerileri","yt":"kzWh6s_rmIM","bas":0,"sn":2021},
-{"id":"Ct_-QkzYt6Y","ad":"Programlar Arası Bileşenler - Erdem-Değer -Eylem Çerçevesi","yt":"Ct_-QkzYt6Y","bas":0,"sn":1534},
+{"id":"Ct_-QkzYt6Y","ad":"Programlar Arası Bileşenler - Erdem-Değer-Eylem Çerçevesi","yt":"Ct_-QkzYt6Y","bas":0,"sn":1534},
 {"id":"xox9-03TTno","ad":"PAB - Sistem Düşüncesi ve Okuryazarlık Becerileri","yt":"xox9-03TTno","bas":0,"sn":1819},
 {"id":"Pa5NRMTknSM","ad":"Disiplinler ve Beceriler Arası İlişkiler Öğrenme Kanıtları","yt":"Pa5NRMTknSM","bas":0,"sn":1095}]},
 {"id":"tymm-yasanti","ad":"Öğrenme-Öğretme Yaşantıları ve Farklılaştırma","zor":2,"tur":"konu","v":[
@@ -177,7 +177,7 @@ window.BOLUMLER = [
 {"id":"2MD-0sp2Uw0","ad":"Rehberliğin Temel İlkeleri - I","yt":"2MD-0sp2Uw0","bas":0,"sn":2301},
 {"id":"pW4Qi6Ov2Rk","ad":"Rehberliğin Temel İlkeleri - II","yt":"pW4Qi6Ov2Rk","bas":0,"sn":1819}]},
 {"id":"reh-hizmet","ad":"Gelişim Süreci ve Hizmetler","zor":1,"tur":"konu","v":[
-{"id":"JSVY1djuh1s","ad":"Rehberliğin Gelişim Süresi","yt":"JSVY1djuh1s","bas":0,"sn":3081},
+{"id":"JSVY1djuh1s","ad":"Rehberliğin Gelişim Süreci","yt":"JSVY1djuh1s","bas":0,"sn":3081},
 {"id":"ugId6egz-xs~1","ad":"Rehberliğin Hizmetleri · Kısım 1/2","yt":"ugId6egz-xs","bas":0,"sn":1844},
 {"id":"ugId6egz-xs~2","ad":"Rehberliğin Hizmetleri · Kısım 2/2","yt":"ugId6egz-xs","bas":1844,"sn":1844},
 {"id":"tj0WTCG_7U0","ad":"Rehberliğin Hizmetleri - II","yt":"tj0WTCG_7U0","bas":0,"sn":2762}]},
@@ -213,10 +213,10 @@ window.BOLUMLER = [
 {"id":"KAZOOZgj6FU","ad":"Temel Kavramlar - III","yt":"KAZOOZgj6FU","bas":0,"sn":2180},
 {"id":"rEpuC1HXan8","ad":"Hata","yt":"rEpuC1HXan8","bas":0,"sn":1836}]},
 {"id":"olc-nitelik","ad":"Ölçme Aracının Nitelikleri","zor":2,"tur":"konu","v":[
-{"id":"na6UXAwKPYQ~1","ad":"Ölme Aracında Bulunması Gereken Nitelikler-I · Kısım 1/2","yt":"na6UXAwKPYQ","bas":0,"sn":2149},
-{"id":"na6UXAwKPYQ~2","ad":"Ölme Aracında Bulunması Gereken Nitelikler-I · Kısım 2/2","yt":"na6UXAwKPYQ","bas":2149,"sn":2149},
+{"id":"na6UXAwKPYQ~1","ad":"Ölçme Aracında Bulunması Gereken Nitelikler-I · Kısım 1/2","yt":"na6UXAwKPYQ","bas":0,"sn":2149},
+{"id":"na6UXAwKPYQ~2","ad":"Ölçme Aracında Bulunması Gereken Nitelikler-I · Kısım 2/2","yt":"na6UXAwKPYQ","bas":2149,"sn":2149},
 {"id":"jOPP2zgpbHQ","ad":"Ölçme Aracında Bulunması Gereken Nitelikler-II","yt":"jOPP2zgpbHQ","bas":0,"sn":2329},
-{"id":"PTzvJnN3idM","ad":"Ölç. Aracında Bulunması Gereken Nitelikler-III","yt":"PTzvJnN3idM","bas":0,"sn":2423}]}]},
+{"id":"PTzvJnN3idM","ad":"Ölçme Aracında Bulunması Gereken Nitelikler-III","yt":"PTzvJnN3idM","bas":0,"sn":2423}]}]},
 {"id":"mat0","ders":"mat","ad":"Matematik – Sıfırdan Kamp","hoca":"İlyas Güneş · Yargı Plus","hiz":1.0,"soruOrani":0.6,"konular":[
 {"id":"m0-islem","ad":"Temel İşlemler","zor":3,"tur":"konu","v":[
 {"id":"LRG_t7oLOYU","ad":"Temel İşlemler","yt":"LRG_t7oLOYU","bas":0,"sn":2578},
@@ -383,7 +383,7 @@ window.BOLUMLER = [
 {"id":"-gRsClNOxCY","ad":"Türkiye'de Madenler","yt":"-gRsClNOxCY","bas":0,"sn":2147},
 {"id":"YiXIbqClheE","ad":"Türkiye'de Enerji Kaynakları","yt":"YiXIbqClheE","bas":0,"sn":1672},
 {"id":"KGZI-anwQV4","ad":"Türkiye'de Sanayi","yt":"KGZI-anwQV4","bas":0,"sn":2351},
-{"id":"cLBWFidFE64","ad":"Madenler, Enerji Kaynakları ve Sanayi - Sorularla Genel Tekrar -2027","yt":"cLBWFidFE64","bas":0,"sn":956}]},
+{"id":"cLBWFidFE64","ad":"Madenler, Enerji Kaynakları ve Sanayi - Sorularla Genel Tekrar","yt":"cLBWFidFE64","bas":0,"sn":956}]},
 {"id":"cog-ulasim","ad":"Ulaşım, Ticaret, Turizm","zor":1,"tur":"konu","v":[
 {"id":"xDxZPO071FM~1","ad":"Türkiye'de Ulaşım - Ticaret - Turizm · Kısım 1/2","yt":"xDxZPO071FM","bas":0,"sn":2552},
 {"id":"xDxZPO071FM~2","ad":"Türkiye'de Ulaşım - Ticaret - Turizm · Kısım 2/2","yt":"xDxZPO071FM","bas":2552,"sn":2552},
@@ -461,21 +461,21 @@ window.BOLUMLER = [
 {"id":"_kMWD9WY6i0~3","ad":"Mevzuat Soru Çözümü · Kısım 3/3","yt":"_kMWD9WY6i0","bas":5675,"sn":2837}]}]},
 {"id":"tar","ders":"tar","ad":"Tarih","hoca":"Aydın Yüce · İndeks Akademi","hiz":1.5,"soruOrani":0.3,"konular":[
 {"id":"tar-oncesi","ad":"İslamiyet Öncesi Türk Tarihi","zor":2,"tur":"konu","v":[
-{"id":"ftvub-TjpSY~1","ad":"İslamiyet Öncesi Türk i Siyasi - I · Kısım 1/2","yt":"ftvub-TjpSY","bas":0,"sn":1825},
-{"id":"ftvub-TjpSY~2","ad":"İslamiyet Öncesi Türk i Siyasi - I · Kısım 2/2","yt":"ftvub-TjpSY","bas":1825,"sn":1825},
-{"id":"eV96v28Fe7w~1","ad":"İslamiyet Öncesi Türk i Siyasi - II · Kısım 1/2","yt":"eV96v28Fe7w","bas":0,"sn":1922},
-{"id":"eV96v28Fe7w~2","ad":"İslamiyet Öncesi Türk i Siyasi - II · Kısım 2/2","yt":"eV96v28Fe7w","bas":1922,"sn":1922},
-{"id":"qUlcdWLl6do~1","ad":"İslamiyet Öncesi Türk i (Kültür ve Uygarlık) - III · Kısım 1/2","yt":"qUlcdWLl6do","bas":0,"sn":2336},
-{"id":"qUlcdWLl6do~2","ad":"İslamiyet Öncesi Türk i (Kültür ve Uygarlık) - III · Kısım 2/2","yt":"qUlcdWLl6do","bas":2336,"sn":2336}]},
+{"id":"ftvub-TjpSY~1","ad":"İslamiyet Öncesi Türk Tarihi Siyasi - I · Kısım 1/2","yt":"ftvub-TjpSY","bas":0,"sn":1825},
+{"id":"ftvub-TjpSY~2","ad":"İslamiyet Öncesi Türk Tarihi Siyasi - I · Kısım 2/2","yt":"ftvub-TjpSY","bas":1825,"sn":1825},
+{"id":"eV96v28Fe7w~1","ad":"İslamiyet Öncesi Türk Tarihi Siyasi - II · Kısım 1/2","yt":"eV96v28Fe7w","bas":0,"sn":1922},
+{"id":"eV96v28Fe7w~2","ad":"İslamiyet Öncesi Türk Tarihi Siyasi - II · Kısım 2/2","yt":"eV96v28Fe7w","bas":1922,"sn":1922},
+{"id":"qUlcdWLl6do~1","ad":"İslamiyet Öncesi Türk Tarihi (Kültür ve Uygarlık) - III · Kısım 1/2","yt":"qUlcdWLl6do","bas":0,"sn":2336},
+{"id":"qUlcdWLl6do~2","ad":"İslamiyet Öncesi Türk Tarihi (Kültür ve Uygarlık) - III · Kısım 2/2","yt":"qUlcdWLl6do","bas":2336,"sn":2336}]},
 {"id":"tar-islam","ad":"Türk-İslam Tarihi","zor":2,"tur":"konu","v":[
-{"id":"tpkT0-HMV0w~1","ad":"Türk - İslam i (Siyasi ) - I · Kısım 1/2","yt":"tpkT0-HMV0w","bas":0,"sn":2497},
-{"id":"tpkT0-HMV0w~2","ad":"Türk - İslam i (Siyasi ) - I · Kısım 2/2","yt":"tpkT0-HMV0w","bas":2497,"sn":2497},
-{"id":"nr6dN0d5kTE~1","ad":"Türk - İslam i Kültür ve Uygarlık - II · Kısım 1/2","yt":"nr6dN0d5kTE","bas":0,"sn":2368},
-{"id":"nr6dN0d5kTE~2","ad":"Türk - İslam i Kültür ve Uygarlık - II · Kısım 2/2","yt":"nr6dN0d5kTE","bas":2368,"sn":2368}]},
+{"id":"tpkT0-HMV0w~1","ad":"Türk - İslam Tarihi (Siyasi) - I · Kısım 1/2","yt":"tpkT0-HMV0w","bas":0,"sn":2497},
+{"id":"tpkT0-HMV0w~2","ad":"Türk - İslam Tarihi (Siyasi) - I · Kısım 2/2","yt":"tpkT0-HMV0w","bas":2497,"sn":2497},
+{"id":"nr6dN0d5kTE~1","ad":"Türk - İslam Tarihi Kültür ve Uygarlık - II · Kısım 1/2","yt":"nr6dN0d5kTE","bas":0,"sn":2368},
+{"id":"nr6dN0d5kTE~2","ad":"Türk - İslam Tarihi Kültür ve Uygarlık - II · Kısım 2/2","yt":"nr6dN0d5kTE","bas":2368,"sn":2368}]},
 {"id":"tar-turkiye","ad":"Türkiye Tarihi (Selçuklu-Beylikler)","zor":2,"tur":"konu","v":[
-{"id":"tKMsoKo2WKg~1","ad":"Türkiye i Siyasi - I · Kısım 1/2","yt":"tKMsoKo2WKg","bas":0,"sn":1926},
-{"id":"tKMsoKo2WKg~2","ad":"Türkiye i Siyasi - I · Kısım 2/2","yt":"tKMsoKo2WKg","bas":1926,"sn":1926},
-{"id":"XneYji-DssQ","ad":"Türkiye i Kültür ve Uygarlık - II","yt":"XneYji-DssQ","bas":0,"sn":2233}]},
+{"id":"tKMsoKo2WKg~1","ad":"Türkiye Tarihi Siyasi - I · Kısım 1/2","yt":"tKMsoKo2WKg","bas":0,"sn":1926},
+{"id":"tKMsoKo2WKg~2","ad":"Türkiye Tarihi Siyasi - I · Kısım 2/2","yt":"tKMsoKo2WKg","bas":1926,"sn":1926},
+{"id":"XneYji-DssQ","ad":"Türkiye Tarihi Kültür ve Uygarlık - II","yt":"XneYji-DssQ","bas":0,"sn":2233}]},
 {"id":"tar-osm-kultur","ad":"Osmanlı Kültür ve Uygarlığı","zor":2,"tur":"konu","v":[
 {"id":"kgAJTS-yvTE~1","ad":"Osmanlı Kültür ve Uygarlığı - I · Kısım 1/2","yt":"kgAJTS-yvTE","bas":0,"sn":2193},
 {"id":"kgAJTS-yvTE~2","ad":"Osmanlı Kültür ve Uygarlığı - I · Kısım 2/2","yt":"kgAJTS-yvTE","bas":2193,"sn":2193},
@@ -497,14 +497,14 @@ window.BOLUMLER = [
 {"id":"bVC_IP-tvlQ","ad":"Osmanlı Gerileme Dönemi XVIII Yüzyılda Osmanlı-Siyasi - I","yt":"bVC_IP-tvlQ","bas":0,"sn":2378},
 {"id":"cS9Y7H0raEY","ad":"Osmanlı Gerileme Dönemi XVIII Yüzyılda Osmanlı-Islahatlar -II","yt":"cS9Y7H0raEY","bas":0,"sn":2096}]},
 {"id":"tar-osm-3","ad":"Osmanlı Dağılma Dönemi","zor":2,"tur":"konu","v":[
-{"id":"AMUImDIp8n0~1","ad":"Osmanlı Dağılma Dönemi (XIX Yüzyılda Osmanlı-Siyasi - I · Kısım 1/2","yt":"AMUImDIp8n0","bas":0,"sn":2188},
-{"id":"AMUImDIp8n0~2","ad":"Osmanlı Dağılma Dönemi (XIX Yüzyılda Osmanlı-Siyasi - I · Kısım 2/2","yt":"AMUImDIp8n0","bas":2188,"sn":2188},
+{"id":"AMUImDIp8n0~1","ad":"Osmanlı Dağılma Dönemi (XIX. Yüzyılda Osmanlı - Siyasi) - I · Kısım 1/2","yt":"AMUImDIp8n0","bas":0,"sn":2188},
+{"id":"AMUImDIp8n0~2","ad":"Osmanlı Dağılma Dönemi (XIX. Yüzyılda Osmanlı - Siyasi) - I · Kısım 2/2","yt":"AMUImDIp8n0","bas":2188,"sn":2188},
 {"id":"DAhgiv7V5Z4~1","ad":"Osmanlı Dağılma Dönemi XIX Yüzyılda Osmanlı Islahatlar - II · Kısım 1/2","yt":"DAhgiv7V5Z4","bas":0,"sn":1972},
 {"id":"DAhgiv7V5Z4~2","ad":"Osmanlı Dağılma Dönemi XIX Yüzyılda Osmanlı Islahatlar - II · Kısım 2/2","yt":"DAhgiv7V5Z4","bas":1972,"sn":1972},
 {"id":"AzB4Qc_G2Gs~1","ad":"Osmanlı Dağılma Dönemi XIX. Yüzyılda Osmanlı Islahatlar- III · Kısım 1/2","yt":"AzB4Qc_G2Gs","bas":0,"sn":2243},
 {"id":"AzB4Qc_G2Gs~2","ad":"Osmanlı Dağılma Dönemi XIX. Yüzyılda Osmanlı Islahatlar- III · Kısım 2/2","yt":"AzB4Qc_G2Gs","bas":2243,"sn":2243}]},
 {"id":"tar-ink-1","ad":"Atatürk'ün Hayatı, Trablusgarp ve Balkan","zor":1,"tur":"konu","v":[
-{"id":"CfKBcWhNKnw","ad":"T.C İnkılap i (Atatürk'ün Hayatı)","yt":"CfKBcWhNKnw","bas":0,"sn":3290},
+{"id":"CfKBcWhNKnw","ad":"T.C. İnkılap Tarihi (Atatürk'ün Hayatı)","yt":"CfKBcWhNKnw","bas":0,"sn":3290},
 {"id":"zk1g_5tHOfg","ad":"Trablusgarp ve Balkan Savaşları","yt":"zk1g_5tHOfg","bas":0,"sn":2229}]},
 {"id":"tar-ink-2","ad":"I. Dünya Savaşı","zor":2,"tur":"konu","v":[
 {"id":"74AQcEkxua0","ad":"I. Dünya Savaşı ve Sonuçları - I","yt":"74AQcEkxua0","bas":0,"sn":3151},
@@ -532,8 +532,8 @@ window.BOLUMLER = [
 {"id":"n-badd9QcfY~1","ad":"Atatürk Dönemi Türk Dış Politikası · Kısım 1/2","yt":"n-badd9QcfY","bas":0,"sn":1945},
 {"id":"n-badd9QcfY~2","ad":"Atatürk Dönemi Türk Dış Politikası · Kısım 2/2","yt":"n-badd9QcfY","bas":1945,"sn":1945}]},
 {"id":"tar-cagdas1","ad":"İki Savaş Arası ve II. Dünya Savaşı","zor":2,"tur":"konu","v":[
-{"id":"FXiUCDX_bH4~1","ad":"Çağdaş Türk ve Dünya i (İki Küresel Savaş Arasında Dünya) · Kısım 1/2","yt":"FXiUCDX_bH4","bas":0,"sn":1865},
-{"id":"FXiUCDX_bH4~2","ad":"Çağdaş Türk ve Dünya i (İki Küresel Savaş Arasında Dünya) · Kısım 2/2","yt":"FXiUCDX_bH4","bas":1865,"sn":1865},
+{"id":"FXiUCDX_bH4~1","ad":"Çağdaş Türk ve Dünya Tarihi (İki Küresel Savaş Arasında Dünya) · Kısım 1/2","yt":"FXiUCDX_bH4","bas":0,"sn":1865},
+{"id":"FXiUCDX_bH4~2","ad":"Çağdaş Türk ve Dünya Tarihi (İki Küresel Savaş Arasında Dünya) · Kısım 2/2","yt":"FXiUCDX_bH4","bas":1865,"sn":1865},
 {"id":"Nv3D_x7DZ9M","ad":"II. Dünya Savaşı - I","yt":"Nv3D_x7DZ9M","bas":0,"sn":2643},
 {"id":"6DA27YrbMV8","ad":"II. Dünya Savaşı - II","yt":"6DA27YrbMV8","bas":0,"sn":2279}]},
 {"id":"tar-cagdas2","ad":"Soğuk Savaş Dönemi","zor":2,"tur":"konu","v":[
@@ -548,3 +548,4 @@ window.BOLUMLER = [
 {"id":"npkE292pdfY~1","ad":"Küreselleşen Dünya - I · Kısım 1/2","yt":"npkE292pdfY","bas":0,"sn":2389},
 {"id":"npkE292pdfY~2","ad":"Küreselleşen Dünya - I · Kısım 2/2","yt":"npkE292pdfY","bas":2389,"sn":2389},
 {"id":"w8z23LxTW34","ad":"Küreselleşen Dünya - II","yt":"w8z23LxTW34","bas":0,"sn":2108}]}]}];
+
